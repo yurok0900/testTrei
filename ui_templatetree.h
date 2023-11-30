@@ -28,10 +28,14 @@ public:
     {
         if (TemplateTree->objectName().isEmpty())
             TemplateTree->setObjectName(QString::fromUtf8("TemplateTree"));
-        TemplateTree->resize(400, 300);
+        TemplateTree->resize(600, 600);
         gridLayout = new QGridLayout(TemplateTree);
         gridLayout->setObjectName(QString::fromUtf8("gridLayout"));
+        gridLayout->setSizeConstraint(QLayout::SetMaximumSize);
         treeWidget = new QTreeWidget(TemplateTree);
+        QTreeWidgetItem *__qtreewidgetitem = new QTreeWidgetItem();
+        __qtreewidgetitem->setText(0, QString::fromUtf8("1"));
+        treeWidget->setHeaderItem(__qtreewidgetitem);
         treeWidget->setObjectName(QString::fromUtf8("treeWidget"));
 
         gridLayout->addWidget(treeWidget, 0, 0, 1, 1);
