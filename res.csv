@@ -1,1 +1,6 @@
-1
+Название,Значение,Размер,Тип,Комментарий
+statistic,RREQ,,STAT,"Статистика"
+metro,REQ,,METRO,"Метрология"
+param,REQ,,PARAM,"Параметры"
+fw_ctrl,REQ,,FW_CTL,"Управление загрузкой firmware"
+fw,REQ,,FW,"Загрузка firmware"
