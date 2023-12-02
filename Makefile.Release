@@ -1136,8 +1136,6 @@ release/parsexml.o: ../test_TREi/parsexml.cpp ../test_TREi/parsexml.h \
 		C:/Qt/Qt5.12.12/5.12.12/mingw73_32/include/QtCore/qcontiguouscache.h \
 		C:/Qt/Qt5.12.12/5.12.12/mingw73_32/include/QtGui/qvector2d.h \
 		C:/Qt/Qt5.12.12/5.12.12/mingw73_32/include/QtGui/qtouchdevice.h \
-		C:/Qt/Qt5.12.12/5.12.12/mingw73_32/include/QtCore/QDebug \
-		C:/Qt/Qt5.12.12/5.12.12/mingw73_32/include/QtCore/QFile \
 		C:/Qt/Qt5.12.12/5.12.12/mingw73_32/include/QtWidgets/QMessageBox \
 		C:/Qt/Qt5.12.12/5.12.12/mingw73_32/include/QtWidgets/qmessagebox.h
 	$(CXX) -c $(CXXFLAGS) $(INCPATH) -o release\parsexml.o ..\test_TREi\parsexml.cpp

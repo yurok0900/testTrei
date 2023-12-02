@@ -13,7 +13,6 @@
 #include <QtWidgets/QApplication>
 #include <QtWidgets/QGridLayout>
 #include <QtWidgets/QHBoxLayout>
-#include <QtWidgets/QHeaderView>
 #include <QtWidgets/QLabel>
 #include <QtWidgets/QListWidget>
 #include <QtWidgets/QMainWindow>
@@ -22,7 +21,6 @@
 #include <QtWidgets/QStatusBar>
 #include <QtWidgets/QTabWidget>
 #include <QtWidgets/QTextEdit>
-#include <QtWidgets/QTreeWidget>
 #include <QtWidgets/QVBoxLayout>
 #include <QtWidgets/QWidget>
 
@@ -38,10 +36,6 @@ public:
     QTextEdit *textEdit;
     QListWidget *listWidget;
     QTabWidget *tabWidget;
-    QWidget *tab;
-    QVBoxLayout *verticalLayout_4;
-    QTreeWidget *treeWidget;
-    QWidget *tab_2;
     QPushButton *pushButton;
     QHBoxLayout *horizontalLayout;
     QPushButton *pushButton_2;
@@ -117,25 +111,8 @@ public:
         tabWidget->setSizePolicy(sizePolicy3);
         tabWidget->setTabPosition(QTabWidget::North);
         tabWidget->setTabShape(QTabWidget::Rounded);
-        tabWidget->setTabsClosable(false);
+        tabWidget->setTabsClosable(true);
         tabWidget->setMovable(true);
-        tab = new QWidget();
-        tab->setObjectName(QString::fromUtf8("tab"));
-        verticalLayout_4 = new QVBoxLayout(tab);
-        verticalLayout_4->setObjectName(QString::fromUtf8("verticalLayout_4"));
-        treeWidget = new QTreeWidget(tab);
-        QTreeWidgetItem *__qtreewidgetitem = new QTreeWidgetItem();
-        __qtreewidgetitem->setText(0, QString::fromUtf8("1"));
-        treeWidget->setHeaderItem(__qtreewidgetitem);
-        treeWidget->setObjectName(QString::fromUtf8("treeWidget"));
-
-        verticalLayout_4->addWidget(treeWidget);
-
-        tabWidget->addTab(tab, QString());
-        tab_2 = new QWidget();
-        tab_2->setObjectName(QString::fromUtf8("tab_2"));
-        tab_2->setEnabled(false);
-        tabWidget->addTab(tab_2, QString());
 
         gridLayout->addWidget(tabWidget, 0, 1, 1, 1);
 
@@ -173,7 +150,7 @@ public:
 
         retranslateUi(MainWindow);
 
-        tabWidget->setCurrentIndex(0);
+        tabWidget->setCurrentIndex(-1);
 
 
         QMetaObject::connectSlotsByName(MainWindow);
@@ -183,8 +160,6 @@ public:
     {
         MainWindow->setWindowTitle(QApplication::translate("MainWindow", "MainWindow", nullptr));
         label->setText(QApplication::translate("MainWindow", "Current path:", nullptr));
-        tabWidget->setTabText(tabWidget->indexOf(tab), QApplication::translate("MainWindow", "Tab 1", nullptr));
-        tabWidget->setTabText(tabWidget->indexOf(tab_2), QApplication::translate("MainWindow", "Tab 2", nullptr));
         pushButton->setText(QApplication::translate("MainWindow", "change path", nullptr));
         pushButton_2->setText(QApplication::translate("MainWindow", "write to csv", nullptr));
         pushButton_3->setText(QApplication::translate("MainWindow", "write select item to csv", nullptr));

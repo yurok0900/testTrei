@@ -21,8 +21,8 @@ QT_BEGIN_MOC_NAMESPACE
 QT_WARNING_PUSH
 QT_WARNING_DISABLE_DEPRECATED
 struct qt_meta_stringdata_MainWindow_t {
-    QByteArrayData data[9];
-    char stringdata0[141];
+    QByteArrayData data[10];
+    char stringdata0[173];
 };
 #define QT_MOC_LITERAL(idx, ofs, len) \
     Q_STATIC_BYTE_ARRAY_DATA_HEADER_INITIALIZER_WITH_OFFSET(len, \
@@ -32,20 +32,22 @@ struct qt_meta_stringdata_MainWindow_t {
 static const qt_meta_stringdata_MainWindow_t qt_meta_stringdata_MainWindow = {
     {
 QT_MOC_LITERAL(0, 0, 10), // "MainWindow"
-QT_MOC_LITERAL(1, 11, 4), // "open"
-QT_MOC_LITERAL(2, 16, 0), // ""
-QT_MOC_LITERAL(3, 17, 21), // "on_pushButton_clicked"
-QT_MOC_LITERAL(4, 39, 31), // "on_listWidget_itemDoubleClicked"
-QT_MOC_LITERAL(5, 71, 16), // "QListWidgetItem*"
-QT_MOC_LITERAL(6, 88, 4), // "item"
-QT_MOC_LITERAL(7, 93, 23), // "on_pushButton_2_clicked"
-QT_MOC_LITERAL(8, 117, 23) // "on_pushButton_3_clicked"
+QT_MOC_LITERAL(1, 11, 21), // "on_pushButton_clicked"
+QT_MOC_LITERAL(2, 33, 0), // ""
+QT_MOC_LITERAL(3, 34, 31), // "on_listWidget_itemDoubleClicked"
+QT_MOC_LITERAL(4, 66, 16), // "QListWidgetItem*"
+QT_MOC_LITERAL(5, 83, 4), // "item"
+QT_MOC_LITERAL(6, 88, 23), // "on_pushButton_2_clicked"
+QT_MOC_LITERAL(7, 112, 23), // "on_pushButton_3_clicked"
+QT_MOC_LITERAL(8, 136, 30), // "on_tabWidget_tabCloseRequested"
+QT_MOC_LITERAL(9, 167, 5) // "index"
 
     },
-    "MainWindow\0open\0\0on_pushButton_clicked\0"
+    "MainWindow\0on_pushButton_clicked\0\0"
     "on_listWidget_itemDoubleClicked\0"
     "QListWidgetItem*\0item\0on_pushButton_2_clicked\0"
-    "on_pushButton_3_clicked"
+    "on_pushButton_3_clicked\0"
+    "on_tabWidget_tabCloseRequested\0index"
 };
 #undef QT_MOC_LITERAL
 
@@ -64,17 +66,17 @@ static const uint qt_meta_data_MainWindow[] = {
 
  // slots: name, argc, parameters, tag, flags
        1,    0,   39,    2, 0x08 /* Private */,
-       3,    0,   40,    2, 0x08 /* Private */,
-       4,    1,   41,    2, 0x08 /* Private */,
+       3,    1,   40,    2, 0x08 /* Private */,
+       6,    0,   43,    2, 0x08 /* Private */,
        7,    0,   44,    2, 0x08 /* Private */,
-       8,    0,   45,    2, 0x08 /* Private */,
+       8,    1,   45,    2, 0x08 /* Private */,
 
  // slots: parameters
     QMetaType::Void,
+    QMetaType::Void, 0x80000000 | 4,    5,
     QMetaType::Void,
-    QMetaType::Void, 0x80000000 | 5,    6,
     QMetaType::Void,
-    QMetaType::Void,
+    QMetaType::Void, QMetaType::Int,    9,
 
        0        // eod
 };
@@ -85,11 +87,11 @@ void MainWindow::qt_static_metacall(QObject *_o, QMetaObject::Call _c, int _id, 
         auto *_t = static_cast<MainWindow *>(_o);
         Q_UNUSED(_t)
         switch (_id) {
-        case 0: _t->open(); break;
-        case 1: _t->on_pushButton_clicked(); break;
-        case 2: _t->on_listWidget_itemDoubleClicked((*reinterpret_cast< QListWidgetItem*(*)>(_a[1]))); break;
-        case 3: _t->on_pushButton_2_clicked(); break;
-        case 4: _t->on_pushButton_3_clicked(); break;
+        case 0: _t->on_pushButton_clicked(); break;
+        case 1: _t->on_listWidget_itemDoubleClicked((*reinterpret_cast< QListWidgetItem*(*)>(_a[1]))); break;
+        case 2: _t->on_pushButton_2_clicked(); break;
+        case 3: _t->on_pushButton_3_clicked(); break;
+        case 4: _t->on_tabWidget_tabCloseRequested((*reinterpret_cast< int(*)>(_a[1]))); break;
         default: ;
         }
     }
